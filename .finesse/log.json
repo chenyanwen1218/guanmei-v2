@@ -1,0 +1,23 @@
+{
+  "name": "guanxiang-meihua",
+  "version": 1,
+  "private": true,
+  "records": [
+    {
+      "date": "2026-12-29",
+      "page": "guanxiang-v2-daily-cast",
+      "register": "product",
+      "shell": "dark-rail + progressive-question-and-result-document",
+      "axes": {
+        "palette": "brick and ink-green on warm stone neutrals",
+        "type": "Chinese sans workspace system",
+        "layout": "question-understanding workspace",
+        "engine": "CSS-feedback",
+        "material": "local-reading-document"
+      },
+      "dials": { "soul": 7, "spectacle": 1, "density": 7 },
+      "brief": "从头重做古梅花日常问事，问题理解优先，直接结论先于卦辞，独立本地卦记"
+    }
+  ]
+}
+
