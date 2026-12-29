@@ -1,0 +1,19 @@
+观象第三方数据与许可说明
+
+1. 六十四卦白话卦辞与爻辞
+来源：dsh-plugin-zhouyi 数据包
+版权：Copyright (c) 2026 HarmonicOdyssey
+许可：MIT License
+完整许可随本公开网页提供：./LICENSE-zhouyi.txt。
+应用内将该文本标为“白话释义”，不冒充文言经文。
+
+2. 汉字笔画数据
+来源：Make Me a Hanzi graphics.txt
+项目：https://github.com/skishore/makemeahanzi
+原始图形数据基于 Arphic PL KaitiM GB 与 Arphic PL UKai。
+许可：Arphic Public License（APL）
+完整说明与许可随本公开网页提供：./LICENSE-strokes.txt、./APL.txt 与 ./LGPL.txt。
+本项目只提取每个汉字的笔画数量，不提供原始字形图形。
+
+3. 开源依赖
+React、Lucide React、Lunar JavaScript、Vite 与测试工具分别遵循其各自许可证。
