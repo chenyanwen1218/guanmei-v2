@@ -44,6 +44,7 @@ npm run build
 - [产品约定](PRODUCT.md)
 - [规则来源与实现约定](docs/rules.md)
 - [网上项目参考](docs/references.md)
+- [验收记录](docs/acceptance.md)
 - [第三方许可说明](public/third-party-notices.txt)
 
 历法、取数、卦序与计算过程可以核对；传统象意不能保证现实预测准确，也不能替代医疗、法律、投资等专业意见。
